@@ -90,7 +90,7 @@ Next, set the profile's [`works`](v) property to the result of the scrapeWorks m
 p.setWorks(scrapeWorks(personUrl));
 ```
 
-If you don't find affiliations, simply set the profile's [`works`](https://github.com/bmckinney/authorids/blob/master/src/main/java/singlejar/domain/EmptyProfiles.java#L63) property to 0
+If you don't find a tag for total works, simply set the profile's [`works`](https://github.com/bmckinney/authorids/blob/master/src/main/java/singlejar/domain/EmptyProfiles.java#L63) property to 0
 
 Example: 
 ```java
