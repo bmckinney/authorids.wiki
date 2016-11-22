@@ -9,7 +9,7 @@ The author profile is a simple set of 6 properties:
 
 This profile is represented in Java using the [Profile](https://github.com/bmckinney/authorids/blob/master/src/main/java/singlejar/domain/Profile.java) class.
 
-Specific profile lists are generated in custom profile classes, one for each platform or service that is supported. Use the [EmptyProfiles](https://github.com/bmckinney/authorids/blob/master/src/main/java/singlejar/domain/EmptyProfiles.java) template as a guide for supporting new profiles.
+Specific profile lists are generated in custom profile classes, one for each platform or service that is supported. Use the [EmptyProfiles](https://github.com/bmckinney/authorids/blob/master/src/main/java/singlejar/domain/EmptyProfiles.java) template as a guide for supporting new profiles. [HOWTO: Add new author profiles](https://github.com/bmckinney/authorids/wiki/HOWTO:-Add-new-author-profiles)
 
 The profile is represented as json:
 
