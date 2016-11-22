@@ -84,7 +84,7 @@ Example:
 Pattern worksTag = Pattern.compile("<a href=\"#\" id=\"docCntLnk\"[^>]+>(\\d+)</a>");
 ```
 
-Next, set the profile's [`works`](v) property to the result of the scrapeWorks method:
+Next, set the profile's [`works`](https://github.com/bmckinney/authorids/blob/master/src/main/java/singlejar/domain/EmptyProfiles.java#L63) property to the result of the scrapeWorks method:
 
 ```java
 p.setWorks(scrapeWorks(personUrl));
