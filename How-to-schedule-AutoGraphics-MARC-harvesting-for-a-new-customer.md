@@ -36,7 +36,7 @@ C:\perl64\bin\perl.exe C:\tasks\scripts\autographics\autographics.pl --cuid LPAR
 
 * Look for the values called out in this example:
 
-![finding customer settings](https://www.dropbox.com/s/5svy45rlmnwu0e5/autographics-finding-customer-settings.png?dl=0)
+![finding customer settings](https://www.dropbox.com/s/5svy45rlmnwu0e5/autographics-finding-customer-settings.png?raw=1)
 
 # Need help or have questions about these instructions?
 
