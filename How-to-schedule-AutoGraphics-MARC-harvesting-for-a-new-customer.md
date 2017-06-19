@@ -14,13 +14,13 @@ C:\perl64\bin\perl.exe C:\tasks\scripts\autographics\autographics.pl --cuid LPAR
 
 | Parameter        | Description |
 |-------------|---------------------------------------------------------------------------------------------------------------------------|                                                                                                                     
-|--adminUser |        Auto-Graphics admin username (required – provided by customer) |
-|--adminPass  |           Auto-Graphics admin password (required – provided by customer) |
-|--cuid        |          Auto-Graphics customer identifier (required – provided by customer, or through inspecting the ILS administrative screen*) |
-|--udbid        |         Auto-Graphics database identifier (required – provided by customer, or through inspecting the ILS administrative screen*) |
-|--cusrvr        |        Auto-Graphics customer server (required – provided by customer, or through inspecting the ILS administrative screen*) |
-|--ftpUser        |       EBSCO FTP username (required – this is our FTP username for this catalog) |
-|--ftpPass         |      EBSCO FTP password (required – this is our FTP password for this catalog) |
+|adminUser |        Auto-Graphics admin username (required – provided by customer) |
+|adminPass  |           Auto-Graphics admin password (required – provided by customer) |
+|cuid        |          Auto-Graphics customer identifier (required – provided by customer, or through inspecting the ILS administrative screen*) |
+|udbid        |         Auto-Graphics database identifier (required – provided by customer, or through inspecting the ILS administrative screen*) |
+|cusrvr        |        Auto-Graphics customer server (required – provided by customer, or through inspecting the ILS administrative screen*) |
+|ftpUser        |       EBSCO FTP username (required – this is our FTP username for this catalog) |
+|ftpPass         |      EBSCO FTP password (required – this is our FTP password for this catalog) |
 
 5. Save the file and log off.
 
